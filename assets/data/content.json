@@ -1,0 +1,75 @@
+[
+  {
+    "id": "intro",
+    "title": "About Empowering the Nation",
+    "category": "Overview",
+    "tags": ["about", "mission"],
+    "body": "Empowering the Nation was established in 2022 by Precious Radebe to provide skills training for domestic workers and gardeners in Johannesburg. The goal is to uplift communities by improving employability and enabling entrepreneurship."
+  },
+  {
+    "id": "sixmonth-summary",
+    "title": "Six-Month Courses",
+    "category": "Course Summary",
+    "body": "Six-month courses (R1500 each): First Aid, Sewing, Landscaping, Life Skills."
+  },
+  {
+    "id": "sixweek-summary",
+    "title": "Six-Week Courses",
+    "category": "Course Summary",
+    "body": "Six-week short courses (R750 each): Child Minding, Cooking, Garden Maintenance."
+  },
+  {
+    "id": "first-aid",
+    "title": "First Aid",
+    "category": "Course (Six-Month)",
+    "body": "Fees: R1500\nPurpose: First aid awareness and basic life support.\nContent:\n- Wounds and bleeding\n- Burns and fractures\n- Emergency scene management\n- CPR\n- Respiratory distress (choking, blocked airway)"
+  },
+  {
+    "id": "sewing",
+    "title": "Sewing",
+    "category": "Course (Six-Month)",
+    "body": "Fees: R1500\nPurpose: Alterations and new garment tailoring services.\nContent:\n- Types of stitches\n- Threading a sewing machine\n- Sewing buttons, zips, hems and seams\n- Alterations\n- Designing and sewing new garments"
+  },
+  {
+    "id": "landscaping",
+    "title": "Landscaping",
+    "category": "Course (Six-Month)",
+    "body": "Fees: R1500\nPurpose: Landscaping services for new and established gardens.\nContent:\n- Indigenous and exotic plants\n- Fixed structures (fountains, benches, braais)\n- Balancing plants and trees\n- Aesthetics of shapes and colours\n- Garden layout"
+  },
+  {
+    "id": "life-skills",
+    "title": "Life Skills",
+    "category": "Course (Six-Month)",
+    "body": "Fees: R1500\nPurpose: Skills to navigate basic life necessities.\nContent:\n- Opening a bank account\n- Basic labour law (know your rights)\n- Reading and writing literacy\n- Numeric literacy"
+  },
+  {
+    "id": "child-minding",
+    "title": "Child Minding",
+    "category": "Course (Six-Week)",
+    "body": "Fees: R750\nPurpose: Basic child and baby care.\nContent:\n- Birth to 6 months needs\n- 7 to 12 months needs\n- Toddler needs\n- Educational toys"
+  },
+  {
+    "id": "cooking",
+    "title": "Cooking",
+    "category": "Course (Six-Week)",
+    "body": "Fees: R750\nPurpose: Prepare and cook nutritious family meals.\nContent:\n- Nutrition basics\n- Proteins, carbs, vegetables\n- Meal planning\n- Tasty, nutritious recipes\n- Preparation and cooking"
+  },
+  {
+    "id": "garden-maintenance",
+    "title": "Garden Maintenance",
+    "category": "Course (Six-Week)",
+    "body": "Fees: R750\nPurpose: Basic watering, pruning, planting in domestic gardens.\nContent:\n- Water restrictions & watering needs\n- Pruning and propagation\n- Planting techniques for different plant types"
+  },
+  {
+    "id": "calculator-info",
+    "title": "Calculate Total Fees",
+    "category": "Interactive",
+    "body": "Select one or more courses to calculate total fees. Discounts: 2 courses = 5%, 3 courses = 10%, 4+ courses = 15%. VAT (15%) is added to the discounted amount."
+  },
+  {
+    "id": "contact-info",
+    "title": "Contact Details",
+    "category": "Info",
+    "body": "Phone: 011 234 5678\nEmail: info@empoweringthenation.co.za\nVenues: Sandton, Soweto, Midrand."
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "First Aid",
+      "body": "Learn first aid awareness and basic life support skills including CPR, wound care, and emergency response.",
+      "category": "Course (Six-Month)"
+    },
+    {
+      "id": "2",
+      "title": "Cooking",
+      "body": "Master nutritious meal preparation, healthy recipes, and proper food hygiene for family and professional settings.",
+      "category": "Course (Six-Week)"
+    },
+    {
+      "id": "3",
+      "title": "Sewing",
+      "body": "Learn professional tailoring, garment design, and alteration techniques to start your own clothing business.",
+      "category": "Course (Six-Month)"
+    },
+    {
+      "id": "4",
+      "title": "Child Minding",
+      "body": "Gain the knowledge and confidence to care for infants, toddlers, and young children responsibly and lovingly.",
+      "category": "Course (Six-Week)"
+    }
+  ]
+}
